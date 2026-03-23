@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacte i Ubicació | Braseria El Teu Lloc Santa Coloma de Farners</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">El Teu Lloc</a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-key="nav_inici">Inici</a></li>
+                <li><a href="menu.html" data-key="nav_carta">Carta</a></li>
+                <li><a href="galeria.html" data-key="nav_galeria">Galeria</a></li>
+                <li><a href="contacto.html" data-key="nav_contacte">Contacte</a></li>
+                <li><a href="reservas.html" class="btn btn-nav" data-key="nav_reservar">Reservar</a></li>
+            </ul>
+            <div class="lang-selector">
+                <select id="lang-selector">
+                    <option value="ca">CA</option>
+                    <option value="es">ES</option>
+                    <option value="en">EN</option>
+                    <option value="fr">FR</option>
+                    <option value="pt">PT</option>
+                    <option value="de">DE</option>
+                </select>
+            </div>
+        </nav>
+    </header>
+
+    <main class="section">
+        <h1 class="section-title fade-in" data-key="con_titol">On Som</h1>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; align-items: start;">
+            <div class="fade-in">
+                <h3 style="margin-bottom: 1.5rem; font-size: 2rem;" data-key="con_dades">Dades de Contacte</h3>
+                <p style="font-size: 1.1rem; margin-bottom: 1rem;">📍 Plaça del Firal 22<br>17430 Santa Coloma de Farners<br>Girona, Espanya</p>
+                <p style="font-size: 1.2rem; margin-bottom: 2rem;">📞 <a href="tel:+34602317080" style="color:var(--brown); font-weight:bold; text-decoration: none;">+34 602 31 70 80</a></p>
+                
+                <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+                    <a href="tel:+34602317080" class="btn btn-nav" data-key="btn_trucar">Trucar Ara</a>
+                    <a href="https://wa.me/34602317080" class="btn" style="color: var(--brown);" target="_blank">WhatsApp</a>
+                </div>
+
+                <div style="margin-top: 3rem;">
+                    <h3 style="margin-bottom: 1rem;" data-key="con_horaris">Horaris</h3>
+                    <p data-key="horari_setmana">Dilluns - Diumenge: 12:30h - 16:00h</p>
+                    <p data-key="horari_finde">Divendres i Dissabte: També de 20:00h - 23:00h</p>
+                </div>
+            </div>
+
+            <div class="fade-in" style="box-shadow: 0 20px 40px rgba(0,0,0,0.1); border-radius: 8px; overflow: hidden;">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2971.85!2d2.66!3d41.86!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12bb21!2zUGxhw6dhIGRlbCBGaXJhbCwgMjIsIDE3NDMwIFNhbnRhIENvbG9tYSBkZSBGYXJuZXJzLCBHXJvbmE!5e0!3m2!1sca!2ses!4v1" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <h3 data-key="footer_nom">Braseria El Teu Lloc</h3>
+        <p>Plaça del Firal 22, 17430 Santa Coloma de Farners, Girona</p>
+        <p data-key="footer_tel">Telèfon: +34 602 31 70 80</p>
+        <p>© 2026 Braseria El Teu Lloc. <span data-key="footer_drets">Tots els drets reservats.</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

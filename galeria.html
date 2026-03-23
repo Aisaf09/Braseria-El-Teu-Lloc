@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Fotos | Braseria El Teu Lloc Santa Coloma de Farners</title>
+    <meta name="description" content="Descobreix l'ambient de la nostra braseria i els nostres millors plats. Imatges reals de les nostres carns a la brasa i tapes a Santa Coloma.">
+    <meta name="keywords" content="fotos restaurant santa coloma de farners, imatges braseria, plats a la brasa girona, interior restaurant el teu lloc">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">El Teu Lloc</a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-key="nav_inici">Inici</a></li>
+                <li><a href="menu.html" data-key="nav_carta">Carta</a></li>
+                <li><a href="galeria.html" data-key="nav_galeria">Galeria</a></li>
+                <li><a href="contacto.html" data-key="nav_contacte">Contacte</a></li>
+                <li><a href="reservas.html" class="btn btn-nav" data-key="nav_reservar">Reservar</a></li>
+            </ul>
+            <div class="lang-selector">
+                <select id="lang-selector">
+                    <option value="ca">CA</option>
+                    <option value="es">ES</option>
+                    <option value="en">EN</option>
+                    <option value="fr">FR</option>
+                    <option value="pt">PT</option>
+                    <option value="de">DE</option>
+                </select>
+            </div>
+        </nav>
+    </header>
+
+    <main class="section">
+        <h1 class="section-title fade-in" data-key="gal_titol">La Nostra Galeria</h1>
+        <p class="fade-in" style="text-align: center; margin-bottom: 2rem;" data-key="gal_subtitol">Descobreix els nostres plats, la nostra graella i l'ambient acollidor del nostre restaurant.</p>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item fade-in">
+                <img src="entrecot" alt="Entrecot">
+            </div>
+            <div class="gallery-item fade-in">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80" alt="Hamburguesa">
+            </div>
+            <div class="gallery-item fade-in">
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80" alt="Graella">
+            </div>
+            <div class="gallery-item fade-in">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Interior">
+            </div>
+            <div class="gallery-item fade-in">
+                <img src="https://images.unsplash.com/photo-1537047902294-62a40c20a6ae?auto=format&fit=crop&w=800&q=80" alt="Taules">
+            </div>
+            <div class="gallery-item fade-in">
+                <img src="https://images.unsplash.com/photo-1582169505937-b9992bd01ed9?auto=format&fit=crop&w=800&q=80" alt="Amanida">
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <h3 data-key="footer_nom">Braseria El Teu Lloc</h3>
+        <p>Plaça del Firal 22, 17430 Santa Coloma de Farners, Girona</p>
+        <p data-key="footer_tel">Telèfon: +34 602 31 70 80</p>
+        <p>© 2026 Braseria El Teu Lloc. <span data-key="footer_drets">Tots els drets reservats.</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant a Santa Coloma de Farners | Braseria El Teu Lloc</title>
+    <meta name="description" content="Busques on menjar a Santa Coloma de Farners? Descobreix Braseria El Teu Lloc a la Plaça del Firal. Cuina mediterrània, tapes i la millor brasa de La Selva.">
+    <meta name="keywords" content="restaurante Santa Coloma de Farners, donde comer Santa Coloma, restaurant La Selva Girona, millor restaurant Santa Coloma">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">El Teu Lloc</a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-key="nav_inici">Inici</a></li>
+                <li><a href="menu.html" data-key="nav_carta">Carta</a></li>
+                <li><a href="galeria.html" data-key="nav_galeria">Galeria</a></li>
+                <li><a href="contacto.html" data-key="nav_contacte">Contacte</a></li>
+                <li><a href="reservas.html" class="btn btn-nav" data-key="nav_reservar">Reservar</a></li>
+            </ul>
+            <div class="lang-selector">
+                <select id="lang-selector">
+                    <option value="ca">CA</option>
+                    <option value="es">ES</option>
+                    <option value="en">EN</option>
+                    <option value="fr">FR</option>
+                    <option value="pt">PT</option>
+                    <option value="de">DE</option>
+                </select>
+            </div>
+        </nav>
+    </header>
+
+    <main class="section">
+        <div style="max-width: 900px; margin: auto; text-align: center;">
+            <h1 class="section-title fade-in" data-key="seo_rest_titol">On menjar a Santa Coloma de Farners?</h1>
+            
+            <div class="fade-in" style="margin-bottom: 3rem;">
+                <p style="font-size: 1.2rem; line-height: 2;" data-key="seo_rest_p1">Si estàs buscant un restaurant a Santa Coloma de Farners que combini tradició, qualitat i un ambient acollidor, la Braseria El Teu Lloc és la teva millor opció.</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 3rem;" class="fade-in">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="Ambient del restaurant" style="width: 100%; border-radius: 8px; box-shadow: 0 10px 20px rgba(0,0,0,0.1);">
+                <div style="text-align: left; display: flex; flex-direction: column; justify-content: center;">
+                    <h2 style="font-family: var(--font-heading); color: var(--brown); font-size: 2rem; margin-bottom: 1rem;" data-key="seo_rest_h2">El teu racó a la Plaça del Firal</h2>
+                    <p data-key="seo_rest_p2">Ja siguis un veí de tota la vida o un turista visitant les termes i la natura de la comarca de la Selva, t'oferim una carta variada pensada per a tots els gustos.</p>
+                    <p style="margin-top: 1rem;" data-key="seo_rest_p3">Des de grups grans fins a sopars romàntics o en família, treballem amb productes de proximitat per garantir el millor sabor.</p>
+                </div>
+            </div>
+            
+            <div class="fade-in">
+                <a href="reservas.html" class="btn btn-nav" style="margin-top: 2rem; display: inline-block; padding: 15px 40px; font-size: 1rem;" data-key="btn_reservar_ara">Reserva la teva taula ara</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <h3 data-key="footer_nom">Braseria El Teu Lloc</h3>
+        <p>Plaça del Firal 22, 17430 Santa Coloma de Farners, Girona</p>
+        <p data-key="footer_tel">Telèfon: +34 602 31 70 80</p>
+        <p>© 2026 Braseria El Teu Lloc. <span data-key="footer_drets">Tots els drets reservats.</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

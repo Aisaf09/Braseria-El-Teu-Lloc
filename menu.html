@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Nostra Carta | Braseria El Teu Lloc Santa Coloma de Farners</title>
+    <meta name="description" content="Consulta la nostra varietat de carns a la brasa, tapes casolanes i postres artesans. Qualitat i sabor tradicional al centre de Santa Coloma de Farners.">
+    <meta name="keywords" content="carta restaurante santa coloma de farners, carns a la brasa, tapes girona, hamburgueses duroc, cuina catalana">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Braseria El Teu Lloc",
+      "image": "URL_DE_TU_IMAGEN_PRINCIPAL",
+      "servesCuisine": "Catalan, Mediterranean, Steakhouse",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Plaça del Firal 22",
+        "addressLocality": "Santa Coloma de Farners",
+        "addressRegion": "Girona",
+        "postalCode": "17430",
+        "addressCountry": "ES"
+      },
+      "telephone": "+34602317080",
+      "menu": "https://elteulloc.cat/menu.html"
+    }
+    </script>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">El Teu Lloc</a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-key="nav_inici">Inici</a></li>
+                <li><a href="menu.html" data-key="nav_carta">Carta</a></li>
+                <li><a href="galeria.html" data-key="nav_galeria">Galeria</a></li>
+                <li><a href="contacto.html" data-key="nav_contacte">Contacte</a></li>
+                <li><a href="reservas.html" class="btn btn-nav" data-key="nav_reservar">Reservar</a></li>
+            </ul>
+            <div class="lang-selector">
+                <select id="lang-selector">
+                    <option value="ca" selected>CA</option>
+                    <option value="es">ES</option>
+                    <option value="en">EN</option>
+                    <option value="fr">FR</option>
+                    <option value="pt">PT</option>
+                    <option value="de">DE</option>
+                </select>
+            </div>
+        </nav>
+    </header>
+
+    <main class="section">
+        <h1 class="section-title fade-in" data-key="menu_titol">La Nostra Carta</h1>
+
+        <div class="menu-category fade-in">
+            <h2 data-key="cat_tapes">Entrants / Tapes</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="item-info">
+                        <strong data-key="pl_braves">Patates Braves</strong>
+                        <p data-key="desc_braves">La nostra salsa secreta</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <strong data-key="pl_calamars">Calamars a la romana</strong>
+                        <p data-key="desc_calamars">Fets al moment</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <strong data-key="pl_croquetes">Croquetes casolanes</strong>
+                        <p data-key="desc_croquetes">De rostit i pernil</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <strong data-key="pl_cesar">Amanida Cèsar</strong>
+                        <p data-key="desc_cesar">Pollastre a la brasa i parmesà</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-category fade-in">
+            <h2 data-key="cat_brasa">Carns a la Brasa</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="item-info">
+                        <strong data-key="pl_entrecot">Entrecot de vedella</strong>
+                        <p data-key="desc_entrecot">Amb guarnició de temporada</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <strong data-key="pl_secret">Secret Ibèric</strong>
+                        <p data-key="desc_secret">A baixa temperatura i marcat a la graella</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <strong data-key="pl_botifarra">Botifarra de pagès</strong>
+                        <p data-key="desc_botifarra">Amb mongetes del ganxet</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <strong data-key="pl_xai">Costelles de xai</strong>
+                        <p data-key="desc_xai">Tendres i saboroses</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-category fade-in">
+            <h2 data-key="cat_burgers">Hamburgueses</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="item-info">
+                        <strong data-key="pl_h_premium">Hamburguesa Premium</strong>
+                        <p data-key="desc_h_premium">Vedella, formatge de cabra, ceba caramel·litzada</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <strong data-key="pl_h_duroc">Hamburguesa Duroc</strong>
+                        <p data-key="desc_h_duroc">Porc Duroc, bacó cruixent, cheddar fos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-category fade-in">
+            <h2 data-key="cat_postres">Postres Artesans</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="item-info">
+                        <strong data-key="pl_crema">Crema Catalana</strong>
+                        <p data-key="desc_crema">Cremada al moment</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <strong data-key="pl_cheesecake">Pastís de Formatge</strong>
+                        <p data-key="desc_cheesecake">Estil Viña</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <strong data-key="pl_coulant">Coulant de Xocolata</strong>
+                        <p data-key="desc_coulant">Amb gelat de vainilla</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <h3 data-key="footer_nom">Braseria El Teu Lloc</h3>
+        <p>Plaça del Firal 22, 17430 Santa Coloma de Farners, Girona</p>
+        <p data-key="footer_tel">Telèfon: +34 602 31 70 80</p>
+        <p>&copy; 2026 Braseria El Teu Lloc. <span data-key="footer_drets">Tots els drets reservats.</span></p>
+    </footer>
+
+    <a href="https://wa.me/34602317080" class="whatsapp-float" target="_blank" aria-label="Contactar per WhatsApp">
+        💬
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
